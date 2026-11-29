@@ -130,6 +130,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1679-max-number-of-k-sum-pairs](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
+| [2396-strictly-palindromic-number](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2491-divide-players-into-teams-of-equal-skill/) | Medium |
 ## Stack
@@ -295,6 +296,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2180-count-integers-with-even-digit-sum](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
 | [2235-add-two-integers](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2235-add-two-integers/) | Easy |
 | [2240-number-of-ways-to-buy-pens-and-pencils](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2240-number-of-ways-to-buy-pens-and-pencils/) | Medium |
+| [2396-strictly-palindromic-number](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [2409-count-days-spent-together](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2409-count-days-spent-together/) | Easy |
 | [2591-distribute-money-to-maximum-children](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2591-distribute-money-to-maximum-children/) | Easy |
 | [3360-stone-removal-game](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/3360-stone-removal-game/) | Easy |
@@ -811,4 +813,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0023-merge-k-sorted-lists/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2396-strictly-palindromic-number](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2396-strictly-palindromic-number/) | Medium |
 <!---LeetCode Topics End-->
