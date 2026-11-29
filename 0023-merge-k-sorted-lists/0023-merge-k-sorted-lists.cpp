@@ -50,17 +50,30 @@ public:
     }
 
     ListNode* mergeKLists(vector<ListNode*>& lists) {
-        
-        int n = lists.size() ;
 
+        int n = lists.size() ;
         if(n == 0) return nullptr ;
 
-        ListNode* ans = NULL ;
 
-        for(int i = 0 ; i < n ; i++ ){
-            ans = merge2Lists(ans , lists[i]) ;
+        while(n > 1 ) {
+            vector<ListNode*> aux ;
+
+            for(int i = 0 ; i < n ; i += 2 ){
+
+                ListNode* l1 = lists[i] ;
+                ListNode* l2 = NULL ;
+
+                if(i+1 < n ) {
+                    l2 = lists[i+1] ;
+                }
+
+                aux.push_back(merge2Lists(l1, l2)) ;
+            }
+            lists = aux ;
+            n = lists.size() ;
         }
-        return ans ;
+        
+        return lists[0] ;
 
     }
 };
