@@ -480,6 +480,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0199-binary-tree-right-side-view](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0207-course-schedule/) | Medium |
+| [0210-course-schedule-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0210-course-schedule-ii/) | Medium |
 | [0226-invert-binary-tree](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
@@ -537,6 +538,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0199-binary-tree-right-side-view](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0207-course-schedule/) | Medium |
+| [0210-course-schedule-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0210-course-schedule-ii/) | Medium |
 | [0226-invert-binary-tree](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0301-remove-invalid-parentheses](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0404-sum-of-left-leaves](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0404-sum-of-left-leaves/) | Easy |
@@ -784,6 +786,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0207-course-schedule/) | Medium |
+| [0210-course-schedule-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0210-course-schedule-ii/) | Medium |
 | [0547-number-of-provinces](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0547-number-of-provinces/) | Medium |
 | [0997-find-the-town-judge](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0997-find-the-town-judge/) | Easy |
 | [1791-find-center-of-star-graph](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1791-find-center-of-star-graph/) | Easy |
@@ -872,6 +875,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0207-course-schedule/) | Medium |
+| [0210-course-schedule-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0210-course-schedule-ii/) | Medium |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
