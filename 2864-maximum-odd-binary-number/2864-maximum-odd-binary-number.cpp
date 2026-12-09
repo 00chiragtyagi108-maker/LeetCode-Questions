@@ -2,26 +2,13 @@ class Solution {
 public:
     string maximumOddBinaryNumber(string s) {
         
-        int n = s.size() ;
-        int countOne = 0 ;
+        int countOne = count(s.begin() , s.end() , '1') ;
+        string result = "" ;
 
-        for(char x : s) {
-            if(x == '1') countOne++ ;
-        }
+        result.append(countOne-1 , '1') ;
+        result.append(s.size() - countOne , '0') ;
+        result += '1' ;
 
-        string result = "1" ;
-        countOne-- ;
-
-        int numPlace = n - countOne ;
-
-        for(int i = 1 ; i < numPlace ; i++ ) {
-            result += '0' ;
-        }
-
-        for(int i= 0 ; i < countOne ; i++ ) {
-            result += '1' ;
-        }
-        reverse(result.begin() , result.end()) ;
         return result ;
     }
 };
