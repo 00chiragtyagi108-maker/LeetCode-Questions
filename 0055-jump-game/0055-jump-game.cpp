@@ -11,7 +11,9 @@ public:
             if(i > maxReach) return false ;
 
             maxReach = max(i+nums[i] , maxReach) ;
+
+            if(maxReach >= n - 1) return true ;
         }    
-        return maxReach >= n-1 ? true : false ;
+        return true ;
     }
 };
