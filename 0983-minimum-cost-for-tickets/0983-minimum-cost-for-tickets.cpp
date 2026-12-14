@@ -19,7 +19,7 @@ public:
         }
         int option2 = costs[1] + minCostSolve(days , costs , i , dp ) ;
 
-        for(i = idx ; i < n && days[i] < days[idx] + 30 ; i++ , dp) ;
+        for(i = idx ; i < n && days[i] < days[idx] + 30 ; i++) ;
 
         int option3 = costs[2] + minCostSolve(days , costs , i , dp) ;
 
