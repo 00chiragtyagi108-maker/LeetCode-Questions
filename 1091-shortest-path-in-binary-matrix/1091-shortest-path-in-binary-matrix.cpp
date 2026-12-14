@@ -20,14 +20,14 @@ public:
 
         vector<vector<int>> result( n ,vector<int>(m , INT_MAX)) ;
 
-        priority_queue<p , vector<p> , greater<p>> pq ;
+        queue<p> pq ;
         pq.push({1,{0,0}}) ;   
         result[0][0] = 1 ;
 
         while(!pq.empty()) {
-            int d = pq.top().first ;
+            int d = pq.front().first ;
 
-            pair<int , int> node = pq.top().second ;
+            pair<int , int> node = pq.front().second ;
             int x = node.first ;
             int y = node.second ;
 
