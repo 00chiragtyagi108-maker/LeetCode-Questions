@@ -58,6 +58,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0948-bag-of-tokens](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0948-bag-of-tokens/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0976-largest-perimeter-triangle/) | Easy |
+| [0983-minimum-cost-for-tickets](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0983-minimum-cost-for-tickets/) | Medium |
 | [0990-satisfiability-of-equality-equations](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0990-satisfiability-of-equality-equations/) | Medium |
 | [0997-find-the-town-judge](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0997-find-the-town-judge/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1004-max-consecutive-ones-iii/) | Medium |
@@ -811,6 +812,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0435-non-overlapping-intervals](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0583-delete-operation-for-two-strings](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0583-delete-operation-for-two-strings/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0678-valid-parenthesis-string/) | Medium |
+| [0983-minimum-cost-for-tickets](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0983-minimum-cost-for-tickets/) | Medium |
 | [1137-n-th-tribonacci-number](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1143-longest-common-subsequence](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1578-minimum-time-to-make-rope-colorful/) | Medium |
