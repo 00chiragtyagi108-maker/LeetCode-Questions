@@ -323,6 +323,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0171-excel-sheet-column-number](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0263-ugly-number](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0263-ugly-number/) | Easy |
 | [0264-ugly-number-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0264-ugly-number-ii/) | Medium |
+| [0279-perfect-squares](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0279-perfect-squares/) | Medium |
 | [0412-fizz-buzz](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0412-fizz-buzz/) | Easy |
 | [0445-add-two-numbers-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
@@ -593,6 +594,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0207-course-schedule](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0210-course-schedule-ii/) | Medium |
 | [0226-invert-binary-tree](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0226-invert-binary-tree/) | Easy |
+| [0279-perfect-squares](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0279-perfect-squares/) | Medium |
 | [0301-remove-invalid-parentheses](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0404-sum-of-left-leaves](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0463-island-perimeter](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0463-island-perimeter/) | Easy |
@@ -807,6 +809,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0198-house-robber](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0213-house-robber-ii/) | Medium |
 | [0264-ugly-number-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0264-ugly-number-ii/) | Medium |
+| [0279-perfect-squares](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0279-perfect-squares/) | Medium |
 | [0338-counting-bits](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0338-counting-bits/) | Easy |
 | [0377-combination-sum-iv](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0377-combination-sum-iv/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0435-non-overlapping-intervals/) | Medium |
@@ -990,4 +993,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0743-network-delay-time](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0743-network-delay-time/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1631-path-with-minimum-effort/) | Medium |
+## Knapsack Problem
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0279-perfect-squares](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0279-perfect-squares/) | Medium |
+## Complete Knapsack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0279-perfect-squares](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0279-perfect-squares/) | Medium |
 <!---LeetCode Topics End-->
