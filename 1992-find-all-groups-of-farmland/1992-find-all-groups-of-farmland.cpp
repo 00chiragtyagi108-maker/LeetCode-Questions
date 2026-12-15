@@ -3,6 +3,7 @@ public:
 
     vector<int> dr = { -1, 1, 0, 0 } ;
     vector<int> dc = { 0, 0, -1, 1 } ;
+
     int rightCol ;
     int bottomRow ;
 
@@ -14,6 +15,7 @@ public:
         vis[row][col] = true ;
 
         for(int i = 0 ; i < 4 ; i++ ) {
+
             int newRow = row + dr[i] ;
             int newCol = col + dc[i] ;
 
@@ -23,7 +25,6 @@ public:
                 bottomRow = max(bottomRow , newRow ) ;
 
                 dfs(land , vis , newRow , newCol ) ;
-
             }
         }
     }
@@ -36,9 +37,6 @@ public:
         vector<vector<bool>> vis(m , vector<bool>(n , false)) ;
         vector<vector<int>> ans ;
 
-        rightCol = 0 ;
-        bottomRow = 0 ;
-
         for(int i = 0 ; i < m ; i++ ) {
             for(int j = 0 ; j < n ; j++ ) {
                 rightCol = j ;
@@ -50,7 +48,6 @@ public:
                 }
             }
         }
-
         return ans ;
     }
 };
