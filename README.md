@@ -9,6 +9,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0001-two-sum/) | Easy |
 | [0004-median-of-two-sorted-arrays](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0016-3sum-closest](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0016-3sum-closest/) | Medium |
+| [0045-jump-game-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0045-jump-game-ii/) | Medium |
 | [0046-permutations](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0047-permutations-ii/) | Medium |
 | [0055-jump-game](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0055-jump-game/) | Medium |
@@ -664,6 +665,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0045-jump-game-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0055-jump-game/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0435-non-overlapping-intervals/) | Medium |
@@ -812,6 +814,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0032-longest-valid-parentheses/) | Hard |
+| [0045-jump-game-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0055-jump-game/) | Medium |
 | [0062-unique-paths](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0062-unique-paths/) | Medium |
 | [0064-minimum-path-sum](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0064-minimum-path-sum/) | Medium |
