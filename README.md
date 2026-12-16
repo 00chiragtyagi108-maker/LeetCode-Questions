@@ -25,6 +25,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0198-house-robber](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0198-house-robber/) | Medium |
 | [0200-number-of-islands](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0200-number-of-islands/) | Medium |
 | [0213-house-robber-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0213-house-robber-ii/) | Medium |
+| [0221-maximal-square](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0221-maximal-square/) | Medium |
 | [0260-single-number-iii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0260-single-number-iii/) | Medium |
 | [0322-coin-change](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0322-coin-change/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0347-top-k-frequent-elements/) | Medium |
@@ -736,6 +737,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0059-spiral-matrix-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0064-minimum-path-sum/) | Medium |
 | [0200-number-of-islands](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0200-number-of-islands/) | Medium |
+| [0221-maximal-square](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0221-maximal-square/) | Medium |
 | [0463-island-perimeter](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0463-island-perimeter/) | Easy |
 | [0566-reshape-the-matrix](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0733-flood-fill](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0733-flood-fill/) | Easy |
@@ -817,6 +819,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0198-house-robber](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0213-house-robber-ii/) | Medium |
+| [0221-maximal-square](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0221-maximal-square/) | Medium |
 | [0264-ugly-number-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0264-ugly-number-ii/) | Medium |
 | [0279-perfect-squares](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0279-perfect-squares/) | Medium |
 | [0322-coin-change](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0322-coin-change/) | Medium |
