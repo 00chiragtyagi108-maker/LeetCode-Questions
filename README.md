@@ -55,6 +55,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0733-flood-fill](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0733-flood-fill/) | Easy |
 | [0735-asteroid-collision](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0735-asteroid-collision/) | Medium |
 | [0739-daily-temperatures](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0739-daily-temperatures/) | Medium |
+| [0740-delete-and-earn](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0740-delete-and-earn/) | Medium |
 | [0881-boats-to-save-people](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0881-boats-to-save-people/) | Medium |
 | [0912-sort-an-array](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0912-sort-an-array/) | Medium |
 | [0922-sort-array-by-parity-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0922-sort-array-by-parity-ii/) | Easy |
@@ -258,6 +259,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0692-top-k-frequent-words](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0705-design-hashset](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0705-design-hashset/) | Easy |
 | [0706-design-hashmap](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0706-design-hashmap/) | Easy |
+| [0740-delete-and-earn](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0740-delete-and-earn/) | Medium |
 | [0771-jewels-and-stones](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0771-jewels-and-stones/) | Easy |
 | [0997-find-the-town-judge](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0997-find-the-town-judge/) | Easy |
 | [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1010-pairs-of-songs-with-total-durations-divisible-by-60/) | Medium |
@@ -832,6 +834,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0435-non-overlapping-intervals](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0583-delete-operation-for-two-strings](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0583-delete-operation-for-two-strings/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0678-valid-parenthesis-string/) | Medium |
+| [0740-delete-and-earn](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0740-delete-and-earn/) | Medium |
 | [0983-minimum-cost-for-tickets](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0983-minimum-cost-for-tickets/) | Medium |
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1039-minimum-score-triangulation-of-polygon/) | Medium |
 | [1137-n-th-tribonacci-number](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1137-n-th-tribonacci-number/) | Easy |
