@@ -129,6 +129,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3727-maximum-alternating-sum-of-squares](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3898-find-the-degree-of-each-vertex](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
@@ -879,6 +880,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2240-number-of-ways-to-buy-pens-and-pencils](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2240-number-of-ways-to-buy-pens-and-pencils/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
