@@ -1,63 +1,88 @@
 class Solution {
 public:
 
-    typedef pair<int,int> P ;
-
-    int PrimsAlgo(vector<vector<P>>& adj , int v ) {
-
+    vector<int> parent ;
+    vector<int> rank ;
+    
+    int find(int x ) {
         
-        priority_queue<P , vector<P> , greater<P>> pq ;
-        pq.push({0,0}) ;
-        vector<bool> inMST( v , false ) ; 
+        if(x == parent[x]) return x ;
+        return parent[x] = find(parent[x] ) ;
+        
+    }
+    
+    void Union(int x , int y ) {
+        
+        int x_parent = find(x) ;
+        int y_parent = find(y) ;
+        
+        if(x_parent == y_parent) return ;
+        
+        if(rank[x_parent] > rank[y_parent]) {
+            parent[y_parent] = x_parent ;
+        }
+        else if(rank[y_parent] > rank[x_parent]) {
+            parent[x_parent] = y_parent ;
+        }
+        else{
+            parent[x_parent] = y_parent ;
+            rank[y_parent]++ ;
+        }
+    }
+    
+    int kruskals(vector<vector<int>>& vec) {
+        
         int sum = 0 ;
-
-        while(!pq.empty()) {
-            auto p = pq.top() ;
-            pq.pop() ;
-
-            int wt = p.first ;
-            int node = p.second ;
-
-            if(inMST[node] == true ) {
-                continue ;
-            }
-
-            inMST[node] = true ;
-            sum += wt ;
-
-            for(auto &tmp : adj[node]) {
-                int neighbour = tmp.first ;
-                int neighbour_wt = tmp.second ;
-
-                if(inMST[neighbour] == false ) {
-                    pq.push({ neighbour_wt , neighbour }) ;
-                }
+        
+        for(auto &temp : vec ) {
+            int u = temp[0] ;
+            int v = temp[1] ;
+            int wt = temp[2] ;
+            
+            int parent_u = find(u ) ;
+            int parent_v = find(v) ;
+            if(parent_u != parent_v ) {
+                Union(u , v ) ;
+                sum += wt;
             }
         }
         return sum ;
     }
 
-    int minCostConnectPoints(vector<vector<int>>& points) {
-        
-        int n = points.size() ;
+int minCostConnectPoints(vector<vector<int>>& points) {
 
-        vector<vector<P>> adj(n) ;
+    int V = points.size();
 
-        for(int i = 0 ; i < n ; i++ ) {
-            for(int j = i+1 ; j < n ; j++ ) {
-                int x1 = points[i][0] ;
-                int y1 = points[i][1] ;
+    parent.resize(V);
+    rank.resize(V, 0);
 
-                int x2 = points[j][0] ;
-                int y2 = points[j][1] ;
-
-                int cost = abs(x2-x1) + abs(y2-y1) ;
-
-                adj[i].push_back({j , cost}) ;
-                adj[j].push_back({i , cost}) ;
-
-            }
-        }
-        return PrimsAlgo(adj , n) ;
+    for(int i = 0; i < V; i++) {
+        parent[i] = i;
     }
-};
+
+    vector<vector<int>> vec;
+
+    for(int i = 0; i < V; i++) {
+        for(int j = i+1; j < V; j++) {
+
+            int x1 = points[i][0];
+            int y1 = points[i][1];
+
+            int x2 = points[j][0];
+            int y2 = points[j][1];
+
+            int cost = abs(x2-x1) + abs(y2-y1);
+
+            vec.push_back({i, j, cost});
+        }
+    }
+
+    sort(vec.begin(), vec.end(),
+    [](vector<int>& vec1, vector<int>& vec2) {
+        return vec1[2] < vec2[2];
+    });
+
+    return kruskals(vec);
+    
+    }
+} ;
