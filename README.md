@@ -559,6 +559,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0547-number-of-provinces](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0547-number-of-provinces/) | Medium |
 | [0572-subtree-of-another-tree](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [0684-redundant-connection](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0684-redundant-connection/) | Medium |
 | [0733-flood-fill](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0733-flood-fill/) | Easy |
 | [0743-network-delay-time](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0743-network-delay-time/) | Medium |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0783-minimum-distance-between-bst-nodes/) | Easy |
@@ -621,6 +622,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0530-minimum-absolute-difference-in-bst](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0547-number-of-provinces](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0547-number-of-provinces/) | Medium |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [0684-redundant-connection](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0684-redundant-connection/) | Medium |
 | [0733-flood-fill](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0733-flood-fill/) | Easy |
 | [0743-network-delay-time](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0743-network-delay-time/) | Medium |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0783-minimum-distance-between-bst-nodes/) | Easy |
@@ -897,6 +899,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0128-longest-consecutive-sequence](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0200-number-of-islands](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0547-number-of-provinces/) | Medium |
+| [0684-redundant-connection](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0684-redundant-connection/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0990-satisfiability-of-equality-equations](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0990-satisfiability-of-equality-equations/) | Medium |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
@@ -911,6 +914,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0207-course-schedule](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0210-course-schedule-ii/) | Medium |
 | [0547-number-of-provinces](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0547-number-of-provinces/) | Medium |
+| [0684-redundant-connection](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0684-redundant-connection/) | Medium |
 | [0743-network-delay-time](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0990-satisfiability-of-equality-equations](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0990-satisfiability-of-equality-equations/) | Medium |
