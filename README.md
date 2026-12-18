@@ -33,6 +33,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0350-intersection-of-two-arrays-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0377-combination-sum-iv](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0377-combination-sum-iv/) | Medium |
 | [0406-queue-reconstruction-by-height](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0406-queue-reconstruction-by-height/) | Medium |
+| [0419-battleships-in-a-board](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0419-battleships-in-a-board/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
@@ -553,6 +554,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0257-binary-tree-paths](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0257-binary-tree-paths/) | Easy |
 | [0404-sum-of-left-leaves](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0404-sum-of-left-leaves/) | Easy |
+| [0419-battleships-in-a-board](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0419-battleships-in-a-board/) | Medium |
 | [0463-island-perimeter](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0463-island-perimeter/) | Easy |
 | [0501-find-mode-in-binary-search-tree](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0501-find-mode-in-binary-search-tree/) | Easy |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
@@ -759,6 +761,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0064-minimum-path-sum](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0064-minimum-path-sum/) | Medium |
 | [0200-number-of-islands](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0200-number-of-islands/) | Medium |
 | [0221-maximal-square](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0221-maximal-square/) | Medium |
+| [0419-battleships-in-a-board](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0419-battleships-in-a-board/) | Medium |
 | [0463-island-perimeter](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0463-island-perimeter/) | Easy |
 | [0566-reshape-the-matrix](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0695-max-area-of-island](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0695-max-area-of-island/) | Medium |
