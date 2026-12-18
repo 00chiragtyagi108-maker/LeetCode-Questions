@@ -56,6 +56,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0735-asteroid-collision](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0735-asteroid-collision/) | Medium |
 | [0739-daily-temperatures](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0739-daily-temperatures/) | Medium |
 | [0740-delete-and-earn](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0740-delete-and-earn/) | Medium |
+| [0781-rabbits-in-forest](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0781-rabbits-in-forest/) | Medium |
 | [0881-boats-to-save-people](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0881-boats-to-save-people/) | Medium |
 | [0912-sort-an-array](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0912-sort-an-array/) | Medium |
 | [0922-sort-array-by-parity-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0922-sort-array-by-parity-ii/) | Easy |
@@ -263,6 +264,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0706-design-hashmap](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0706-design-hashmap/) | Easy |
 | [0740-delete-and-earn](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0740-delete-and-earn/) | Medium |
 | [0771-jewels-and-stones](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0771-jewels-and-stones/) | Easy |
+| [0781-rabbits-in-forest](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0781-rabbits-in-forest/) | Medium |
 | [0997-find-the-town-judge](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0997-find-the-town-judge/) | Easy |
 | [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1010-pairs-of-songs-with-total-durations-divisible-by-60/) | Medium |
 | [1122-relative-sort-array](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1122-relative-sort-array/) | Easy |
@@ -340,6 +342,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0779-k-th-symbol-in-grammar](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
+| [0781-rabbits-in-forest](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0781-rabbits-in-forest/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1137-n-th-tribonacci-number/) | Easy |
@@ -680,6 +683,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0561-array-partition](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0561-array-partition/) | Easy |
 | [0605-can-place-flowers](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0605-can-place-flowers/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0678-valid-parenthesis-string/) | Medium |
+| [0781-rabbits-in-forest](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0781-rabbits-in-forest/) | Medium |
 | [0881-boats-to-save-people](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0881-boats-to-save-people/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [0948-bag-of-tokens](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0948-bag-of-tokens/) | Medium |
