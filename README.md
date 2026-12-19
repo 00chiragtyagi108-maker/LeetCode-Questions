@@ -98,6 +98,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1720-decode-xored-array](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1720-decode-xored-array/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1769-minimum-number-of-operations-to-move-all-balls-to-each-box/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2022-convert-1d-array-into-2d-array](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2022-convert-1d-array-into-2d-array/) | Easy |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
@@ -172,6 +173,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0948-bag-of-tokens](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0948-bag-of-tokens/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1679-max-number-of-k-sum-pairs](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2396-strictly-palindromic-number](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
 | [2460-apply-operations-to-an-array](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2460-apply-operations-to-an-array/) | Easy |
@@ -441,6 +443,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1689-partitioning-into-minimum-number-of-deci-binary-numbers/) | Medium |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1769-minimum-number-of-operations-to-move-all-balls-to-each-box/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2125-number-of-laser-beams-in-a-bank/) | Medium |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2224-minimum-number-of-operations-to-convert-time/) | Easy |
