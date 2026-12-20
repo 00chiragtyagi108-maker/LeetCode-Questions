@@ -105,6 +105,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
+| [2097-valid-arrangement-of-pairs](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2125-number-of-laser-beams-in-a-bank/) | Medium |
 | [2256-minimum-average-difference](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -582,6 +583,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1631-path-with-minimum-effort](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+| [2097-valid-arrangement-of-pairs](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph/) | Medium |
 | [2331-evaluate-boolean-binary-tree](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2331-evaluate-boolean-binary-tree/) | Easy |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
@@ -937,6 +939,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1584-min-cost-to-connect-all-points](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1791-find-center-of-star-graph](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [1971-find-if-path-exists-in-graph](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+| [2097-valid-arrangement-of-pairs](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph/) | Medium |
 | [3898-find-the-degree-of-each-vertex](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
@@ -1077,4 +1080,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1039-minimum-score-triangulation-of-polygon/) | Medium |
+## Eulerian Circuit
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Eulerian Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Semi-Eulerian Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 <!---LeetCode Topics End-->
