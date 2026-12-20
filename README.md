@@ -13,6 +13,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0046-permutations](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0047-permutations-ii/) | Medium |
 | [0055-jump-game](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0055-jump-game/) | Medium |
+| [0057-insert-interval](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0057-insert-interval/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0064-minimum-path-sum/) | Medium |
 | [0078-subsets](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0078-subsets/) | Medium |
