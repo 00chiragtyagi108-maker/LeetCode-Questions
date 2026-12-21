@@ -15,6 +15,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0055-jump-game](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0055-jump-game/) | Medium |
 | [0057-insert-interval](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0057-insert-interval/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0059-spiral-matrix-ii/) | Medium |
+| [0063-unique-paths-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0063-unique-paths-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0064-minimum-path-sum/) | Medium |
 | [0078-subsets](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0078-subsets/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
@@ -772,6 +773,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0059-spiral-matrix-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0059-spiral-matrix-ii/) | Medium |
+| [0063-unique-paths-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0063-unique-paths-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0064-minimum-path-sum/) | Medium |
 | [0200-number-of-islands](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0200-number-of-islands/) | Medium |
 | [0221-maximal-square](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0221-maximal-square/) | Medium |
@@ -854,6 +856,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0045-jump-game-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0055-jump-game/) | Medium |
 | [0062-unique-paths](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0062-unique-paths/) | Medium |
+| [0063-unique-paths-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0063-unique-paths-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0064-minimum-path-sum/) | Medium |
 | [0096-unique-binary-search-trees](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
