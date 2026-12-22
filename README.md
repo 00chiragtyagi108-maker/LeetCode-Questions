@@ -100,6 +100,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1710-maximum-units-on-a-truck](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1710-maximum-units-on-a-truck/) | Easy |
 | [1720-decode-xored-array](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1720-decode-xored-array/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1748-sum-of-unique-elements/) | Easy |
+| [1765-map-of-highest-peak](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1765-map-of-highest-peak/) | Medium |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1769-minimum-number-of-operations-to-move-all-balls-to-each-box/) | Medium |
 | [1824-minimum-sideway-jumps](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1824-minimum-sideway-jumps/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -651,6 +652,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1319-number-of-operations-to-make-network-connected](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1631-path-with-minimum-effort/) | Medium |
+| [1765-map-of-highest-peak](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1765-map-of-highest-peak/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph/) | Medium |
@@ -788,6 +790,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1091-shortest-path-in-binary-matrix](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1380-lucky-numbers-in-a-matrix/) | Easy |
 | [1631-path-with-minimum-effort](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1631-path-with-minimum-effort/) | Medium |
+| [1765-map-of-highest-peak](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1765-map-of-highest-peak/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2022-convert-1d-array-into-2d-array](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2022-convert-1d-array-into-2d-array/) | Easy |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2125-number-of-laser-beams-in-a-bank/) | Medium |
