@@ -288,6 +288,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1679-max-number-of-k-sum-pairs](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 | [1748-sum-of-unique-elements](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1748-sum-of-unique-elements/) | Easy |
+| [2262-total-appeal-of-a-string](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2491-divide-players-into-teams-of-equal-skill/) | Medium |
@@ -459,6 +460,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2125-number-of-laser-beams-in-a-bank/) | Medium |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2224-minimum-number-of-operations-to-convert-time/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2262-total-appeal-of-a-string](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2409-count-days-spent-together](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2409-count-days-spent-together/) | Easy |
 | [2414-length-of-the-longest-alphabetical-continuous-substring](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2414-length-of-the-longest-alphabetical-continuous-substring/) | Medium |
@@ -893,6 +895,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1143-longest-common-subsequence](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1578-minimum-time-to-make-rope-colorful/) | Medium |
 | [1824-minimum-sideway-jumps](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1824-minimum-sideway-jumps/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3693-climbing-stairs-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 ## String Matching
