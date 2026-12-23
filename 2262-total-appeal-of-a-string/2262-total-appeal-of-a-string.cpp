@@ -13,8 +13,6 @@ public:
 
             int leftStart = i - lastIndex[ch] ;
             int rightEnd = n - i ;
-
-            int idx = 
             ans += 1LL * leftStart * rightEnd ;
 
             lastIndex[ch] = i ;
