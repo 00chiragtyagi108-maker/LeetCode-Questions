@@ -373,6 +373,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1486-xor-operation-in-an-array](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1486-xor-operation-in-an-array/) | Easy |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1561-maximum-number-of-coins-you-can-get/) | Medium |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1716-calculate-money-in-leetcode-bank/) | Easy |
+| [2063-vowels-of-all-substrings](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2063-vowels-of-all-substrings/) | Medium |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2125-number-of-laser-beams-in-a-bank/) | Medium |
 | [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2177-find-three-consecutive-integers-that-sum-to-a-given-number/) | Medium |
 | [2180-count-integers-with-even-digit-sum](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
@@ -456,6 +457,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1769-minimum-number-of-operations-to-move-all-balls-to-each-box/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2063-vowels-of-all-substrings](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2063-vowels-of-all-substrings/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2125-number-of-laser-beams-in-a-bank/) | Medium |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2224-minimum-number-of-operations-to-convert-time/) | Easy |
@@ -895,6 +897,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1143-longest-common-subsequence](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1578-minimum-time-to-make-rope-colorful/) | Medium |
 | [1824-minimum-sideway-jumps](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1824-minimum-sideway-jumps/) | Medium |
+| [2063-vowels-of-all-substrings](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2063-vowels-of-all-substrings/) | Medium |
 | [2262-total-appeal-of-a-string](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3693-climbing-stairs-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
@@ -1039,6 +1042,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0062-unique-paths](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0062-unique-paths/) | Medium |
 | [1201-ugly-number-iii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1201-ugly-number-iii/) | Medium |
+| [2063-vowels-of-all-substrings](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2063-vowels-of-all-substrings/) | Medium |
 ## Least Common Multiple
 | Problem Name | Difficulty |
 | ------- | ------- |
