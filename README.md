@@ -25,6 +25,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [0130-surrounded-regions](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0130-surrounded-regions/) | Medium |
 | [0136-single-number](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0136-single-number/) | Easy |
 | [0198-house-robber](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0198-house-robber/) | Medium |
 | [0200-number-of-islands](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0200-number-of-islands/) | Medium |
@@ -578,6 +579,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0098-validate-binary-search-tree](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
+| [0130-surrounded-regions](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0130-surrounded-regions/) | Medium |
 | [0199-binary-tree-right-side-view](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0207-course-schedule/) | Medium |
@@ -650,6 +652,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0130-surrounded-regions](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0130-surrounded-regions/) | Medium |
 | [0199-binary-tree-right-side-view](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0207-course-schedule/) | Medium |
@@ -806,6 +809,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0059-spiral-matrix-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0063-unique-paths-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0063-unique-paths-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0064-minimum-path-sum/) | Medium |
+| [0130-surrounded-regions](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0200-number-of-islands/) | Medium |
 | [0221-maximal-square](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0221-maximal-square/) | Medium |
 | [0419-battleships-in-a-board](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0419-battleships-in-a-board/) | Medium |
@@ -960,6 +964,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [0130-surrounded-regions](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0684-redundant-connection/) | Medium |
