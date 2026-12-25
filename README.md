@@ -83,6 +83,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1051-height-checker](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1051-height-checker/) | Easy |
 | [1091-shortest-path-in-binary-matrix](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1122-relative-sort-array](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1122-relative-sort-array/) | Easy |
+| [1254-number-of-closed-islands](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1266-minimum-time-visiting-all-points](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1266-minimum-time-visiting-all-points/) | Easy |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1282-group-the-people-given-the-group-size-they-belong-to/) | Medium |
 | [1306-jump-game-iii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1306-jump-game-iii/) | Medium |
@@ -608,6 +609,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0938-range-sum-of-bst](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0938-range-sum-of-bst/) | Easy |
 | [1020-number-of-enclaves](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1020-number-of-enclaves/) | Medium |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1038-binary-search-tree-to-greater-sum-tree/) | Medium |
+| [1254-number-of-closed-islands](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
 | [1306-jump-game-iii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1306-jump-game-iii/) | Medium |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
@@ -676,6 +678,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0994-rotting-oranges](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0994-rotting-oranges/) | Medium |
 | [1020-number-of-enclaves](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1020-number-of-enclaves/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
+| [1254-number-of-closed-islands](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1306-jump-game-iii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1306-jump-game-iii/) | Medium |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
@@ -820,6 +823,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0994-rotting-oranges](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0994-rotting-oranges/) | Medium |
 | [1020-number-of-enclaves](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1020-number-of-enclaves/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
+| [1254-number-of-closed-islands](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1380-lucky-numbers-in-a-matrix/) | Easy |
 | [1631-path-with-minimum-effort](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1765-map-of-highest-peak](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1765-map-of-highest-peak/) | Medium |
@@ -972,6 +976,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0785-is-graph-bipartite](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0990-satisfiability-of-equality-equations](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0990-satisfiability-of-equality-equations/) | Medium |
 | [1020-number-of-enclaves](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1020-number-of-enclaves/) | Medium |
+| [1254-number-of-closed-islands](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1631-path-with-minimum-effort/) | Medium |
