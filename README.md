@@ -368,6 +368,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0009-palindrome-number](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0009-palindrome-number/) | Easy |
 | [0062-unique-paths](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0062-unique-paths/) | Medium |
 | [0096-unique-binary-search-trees](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0168-excel-sheet-column-title](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0168-excel-sheet-column-title/) | Easy |
