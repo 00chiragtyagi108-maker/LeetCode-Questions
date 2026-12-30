@@ -109,6 +109,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
 | [1679-max-number-of-k-sum-pairs](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
+| [1691-maximum-height-by-stacking-cuboids](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1691-maximum-height-by-stacking-cuboids/) | Hard |
 | [1710-maximum-units-on-a-truck](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1710-maximum-units-on-a-truck/) | Easy |
 | [1720-decode-xored-array](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1720-decode-xored-array/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1748-sum-of-unique-elements/) | Easy |
@@ -363,6 +364,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1561-maximum-number-of-coins-you-can-get/) | Medium |
 | [1679-max-number-of-k-sum-pairs](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
+| [1691-maximum-height-by-stacking-cuboids](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1691-maximum-height-by-stacking-cuboids/) | Hard |
 | [1710-maximum-units-on-a-truck](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1710-maximum-units-on-a-truck/) | Easy |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -963,6 +965,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1143-longest-common-subsequence](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1402-reducing-dishes](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1402-reducing-dishes/) | Hard |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1578-minimum-time-to-make-rope-colorful/) | Medium |
+| [1691-maximum-height-by-stacking-cuboids](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1691-maximum-height-by-stacking-cuboids/) | Hard |
 | [1824-minimum-sideway-jumps](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1824-minimum-sideway-jumps/) | Medium |
 | [2063-vowels-of-all-substrings](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2063-vowels-of-all-substrings/) | Medium |
 | [2262-total-appeal-of-a-string](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2262-total-appeal-of-a-string/) | Hard |
