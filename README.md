@@ -535,6 +535,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0287-find-the-duplicate-number](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0338-counting-bits](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0338-counting-bits/) | Easy |
 | [0389-find-the-difference](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0389-find-the-difference/) | Easy |
+| [0397-integer-replacement](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0397-integer-replacement/) | Medium |
 | [0461-hamming-distance](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0461-hamming-distance/) | Easy |
 | [0476-number-complement](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0476-number-complement/) | Easy |
 | [0645-set-mismatch](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0645-set-mismatch/) | Easy |
@@ -772,6 +773,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0045-jump-game-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0055-jump-game/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+| [0397-integer-replacement](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0397-integer-replacement/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
 | [0455-assign-cookies](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0455-assign-cookies/) | Easy |
@@ -954,6 +956,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0338-counting-bits](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0338-counting-bits/) | Easy |
 | [0354-russian-doll-envelopes](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0354-russian-doll-envelopes/) | Hard |
 | [0377-combination-sum-iv](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0377-combination-sum-iv/) | Medium |
+| [0397-integer-replacement](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0397-integer-replacement/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0486-predict-the-winner](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0486-predict-the-winner/) | Medium |
 | [0583-delete-operation-for-two-strings](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0583-delete-operation-for-two-strings/) | Medium |
@@ -1077,6 +1080,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0397-integer-replacement](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0397-integer-replacement/) | Medium |
 | [1137-n-th-tribonacci-number](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1137-n-th-tribonacci-number/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
