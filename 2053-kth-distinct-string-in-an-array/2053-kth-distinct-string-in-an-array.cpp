@@ -3,7 +3,8 @@ public:
     string kthDistinct(vector<string>& arr, int k) {
         
         int n = arr.size() ;
-        map<string , int > mp ;
+        
+        unordered_map<string, int> mp;
         for(string &ch : arr) {
             mp[ch]++ ;
         }
