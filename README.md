@@ -96,6 +96,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1380-lucky-numbers-in-a-matrix](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1380-lucky-numbers-in-a-matrix/) | Easy |
 | [1381-design-a-stack-with-increment-operation](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1381-design-a-stack-with-increment-operation/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [1388-pizza-with-3n-slices](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1388-pizza-with-3n-slices/) | Hard |
 | [1402-reducing-dishes](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1402-reducing-dishes/) | Hard |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
@@ -788,6 +789,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1221-split-a-string-in-balanced-strings](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1221-split-a-string-in-balanced-strings/) | Easy |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1282-group-the-people-given-the-group-size-they-belong-to/) | Medium |
 | [1323-maximum-69-number](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1323-maximum-69-number/) | Easy |
+| [1388-pizza-with-3n-slices](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1388-pizza-with-3n-slices/) | Hard |
 | [1402-reducing-dishes](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1402-reducing-dishes/) | Hard |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1561-maximum-number-of-coins-you-can-get/) | Medium |
@@ -898,6 +900,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0743-network-delay-time](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0743-network-delay-time/) | Medium |
 | [0912-sort-an-array](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0912-sort-an-array/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0973-k-closest-points-to-origin/) | Medium |
+| [1388-pizza-with-3n-slices](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1388-pizza-with-3n-slices/) | Hard |
 | [1631-path-with-minimum-effort](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
@@ -966,6 +969,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1039-minimum-score-triangulation-of-polygon/) | Medium |
 | [1137-n-th-tribonacci-number](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1143-longest-common-subsequence](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1143-longest-common-subsequence/) | Medium |
+| [1388-pizza-with-3n-slices](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1388-pizza-with-3n-slices/) | Hard |
 | [1402-reducing-dishes](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1402-reducing-dishes/) | Hard |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1578-minimum-time-to-make-rope-colorful/) | Medium |
 | [1691-maximum-height-by-stacking-cuboids](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1691-maximum-height-by-stacking-cuboids/) | Hard |
