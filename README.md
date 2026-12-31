@@ -27,6 +27,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0128-longest-consecutive-sequence](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0130-surrounded-regions](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0130-surrounded-regions/) | Medium |
 | [0136-single-number](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0136-single-number/) | Easy |
+| [0179-largest-number](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0179-largest-number/) | Medium |
 | [0198-house-robber](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0198-house-robber/) | Medium |
 | [0200-number-of-islands](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0200-number-of-islands/) | Medium |
 | [0213-house-robber-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0213-house-robber-ii/) | Medium |
@@ -338,6 +339,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0016-3sum-closest](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0016-3sum-closest/) | Medium |
 | [0047-permutations-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0047-permutations-ii/) | Medium |
 | [0148-sort-list](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0148-sort-list/) | Medium |
+| [0179-largest-number](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0179-largest-number/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0350-intersection-of-two-arrays-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0354-russian-doll-envelopes](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0354-russian-doll-envelopes/) | Hard |
@@ -469,6 +471,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0038-count-and-say](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0038-count-and-say/) | Medium |
 | [0168-excel-sheet-column-title](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0171-excel-sheet-column-number](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0171-excel-sheet-column-number/) | Easy |
+| [0179-largest-number](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0179-largest-number/) | Medium |
 | [0257-binary-tree-paths](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0257-binary-tree-paths/) | Easy |
 | [0301-remove-invalid-parentheses](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0383-ransom-note](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0383-ransom-note/) | Easy |
@@ -774,6 +777,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0045-jump-game-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0055-jump-game/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+| [0179-largest-number](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0179-largest-number/) | Medium |
 | [0397-integer-replacement](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0397-integer-replacement/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
