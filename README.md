@@ -969,6 +969,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1039-minimum-score-triangulation-of-polygon/) | Medium |
 | [1137-n-th-tribonacci-number](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1143-longest-common-subsequence](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1143-longest-common-subsequence/) | Medium |
+| [1155-number-of-dice-rolls-with-target-sum](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1155-number-of-dice-rolls-with-target-sum/) | Medium |
 | [1388-pizza-with-3n-slices](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1388-pizza-with-3n-slices/) | Hard |
 | [1402-reducing-dishes](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1402-reducing-dishes/) | Hard |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/1578-minimum-time-to-make-rope-colorful/) | Medium |
