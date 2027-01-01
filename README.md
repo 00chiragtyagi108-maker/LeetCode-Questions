@@ -42,6 +42,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0354-russian-doll-envelopes](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0354-russian-doll-envelopes/) | Hard |
 | [0377-combination-sum-iv](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0377-combination-sum-iv/) | Medium |
 | [0406-queue-reconstruction-by-height](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0406-queue-reconstruction-by-height/) | Medium |
+| [0416-partition-equal-subset-sum](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0419-battleships-in-a-board](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0419-battleships-in-a-board/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
@@ -965,6 +966,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0354-russian-doll-envelopes](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0354-russian-doll-envelopes/) | Hard |
 | [0377-combination-sum-iv](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0377-combination-sum-iv/) | Medium |
 | [0397-integer-replacement](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0397-integer-replacement/) | Medium |
+| [0416-partition-equal-subset-sum](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0486-predict-the-winner](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0486-predict-the-winner/) | Medium |
 | [0583-delete-operation-for-two-strings](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0583-delete-operation-for-two-strings/) | Medium |
@@ -1183,6 +1185,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0279-perfect-squares](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0279-perfect-squares/) | Medium |
 | [0322-coin-change](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0322-coin-change/) | Medium |
+| [0416-partition-equal-subset-sum](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0416-partition-equal-subset-sum/) | Medium |
 ## Complete Knapsack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1257,4 +1260,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0278-first-bad-version/) | Easy |
+## 0-1 Knapsack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0416-partition-equal-subset-sum](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0416-partition-equal-subset-sum/) | Medium |
 <!---LeetCode Topics End-->
