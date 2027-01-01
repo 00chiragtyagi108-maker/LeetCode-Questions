@@ -244,6 +244,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
+| [0278-first-bad-version](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0278-first-bad-version/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0350-intersection-of-two-arrays-ii](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
@@ -1252,4 +1253,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0354-russian-doll-envelopes](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0354-russian-doll-envelopes/) | Hard |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
