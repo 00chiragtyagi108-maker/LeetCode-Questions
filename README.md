@@ -515,6 +515,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2125-number-of-laser-beams-in-a-bank/) | Medium |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2224-minimum-number-of-operations-to-convert-time/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2259-remove-digit-from-number-to-maximize-result/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2409-count-days-spent-together](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2409-count-days-spent-together/) | Easy |
@@ -809,6 +810,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2224-minimum-number-of-operations-to-convert-time/) | Easy |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2259-remove-digit-from-number-to-maximize-result/) | Easy |
 | [2333-minimum-sum-of-squared-difference](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
@@ -1025,6 +1027,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2240-number-of-ways-to-buy-pens-and-pencils](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2240-number-of-ways-to-buy-pens-and-pencils/) | Medium |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2259-remove-digit-from-number-to-maximize-result/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/00chiragtyagi108-maker/LeetCode-Questions/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
